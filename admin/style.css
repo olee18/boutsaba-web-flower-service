@@ -1,0 +1,78 @@
+body{
+    font-family: Noto Sans Lao;
+    height: 100vh;
+}
+.option{
+    border: none;
+
+}
+.img{
+   border-radius: 50%;
+
+}
+.header{
+background-color:  #974518;
+
+}
+.navbar{
+    background-color: #b3704c;
+   
+}
+.index{
+    color: #b07d62;
+    
+}
+.thead{
+    background-color: #b4ccb9;
+}
+.buttonadd{
+    background-color: #14b8ff;
+    color: #fff;
+}
+.buttonadd:hover{
+    background-color: #e84d5b;
+    color: #fff;
+}
+.textfont{
+color: #fff;
+}
+.btndelete{
+    background-color: #e84d5b;
+    color: #fff;
+}
+.btndelete:hover{
+    background-color: #b4ccb9;
+    color: #fff;
+}
+.btnedit{
+    background-color: #b3704c;
+    color: #fff;
+}
+.btnedit:hover{
+    background-color: #c2b79b;
+    color: #fff;
+}
+.btnconfirm{
+    background-color: #3a5f6f;
+    color: #fff;
+}
+.btnconfirm:hover{
+    background-color: #625d1a;
+    color: #fff;
+}
+.titel{
+    color: #000;
+}
+.login_bg{
+    background-color: #fff;
+}
+.login_form{
+background-color: #fff;
+color: #b07d62;
+height: 320px;
+
+
+}
+.user{
+    background-color: #fcbc9a;
+}

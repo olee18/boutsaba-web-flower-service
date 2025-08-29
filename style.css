@@ -1,0 +1,88 @@
+body{
+    font-family: Noto Sans Lao;
+}
+.option{
+    border: none;
+
+}
+.img{
+   border-radius: 50%;
+
+}
+.header{
+background-color: #974518;
+}
+.navbar{
+    background-color: #974518;
+}
+.index{
+    color: #fff;
+    font-size: 25px;
+    
+}
+.thead{
+    background-color: #b4ccb9;
+}
+.buttonadd{
+    background-color: #e84d5b;
+    color: #fff;
+}
+.buttonadd:hover{
+    background-color: #4c4b28;
+    color: #fff;
+}
+.textfont{
+color: #fff;
+}
+.btndelete{
+    background-color: #e84d5b;
+    color: #fff;
+}
+.btndelete:hover{
+    background-color: #b4ccb9;
+    color: #fff;
+}
+.btnedit{
+    background-color: #14b8ff;
+    color: #fff;
+}
+.btnedit:hover{
+    background-color: #c2b79b;
+    color: #fff;
+}
+.btnconfirm{
+    background-color: #4c4b28;
+    color: #fff;
+}
+.btnconfirm:hover{
+    background-color: #b07d62;
+    color: #fff;
+}
+.titel{
+    color: #000;
+    
+}
+.login_bg{
+    background-color: #fff;
+}
+.login_form{
+background-color: #FFF;
+color: #b07d62;
+height: 320px;
+
+
+}
+.out{
+    text-align: right;
+}
+.navbar-light .navbar-nav .nav-link {
+  color: #000;
+}
+ .img_bg {
+      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('img/bg.jpeg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-attachment: fixed; /* optional: makes it scroll nicely */
+      color:white;
+    }
